@@ -1,6 +1,6 @@
 # Prompt S: Field Notes animated character, day 1 (Mon Dec 7)
 
-Run this on Tan's laptop in Claude Code, where his video skills live. git pull, read STATUS.md, then meetings-digest-nov29-dec6.md, then this.
+Run this on Tan's laptop in Claude Code, started in C:\dev so it can see the video setups in tan-tests-everything, Tickets4Fans and GiftSolutions. If C:\dev\stewardli-ops is missing, clone github.com/tanandfaminc/stewardli-ops there. git pull, read STATUS.md, then meetings-digest-nov29-dec6.md, then this.
 
 ## Context
 On Dec 6 the team agreed on an animated character of Chris that presents Stewardli "Field Notes" on Instagram and LinkedIn. The topics are nonprofit data, fundraising, donor retention and stewardship. A Christmas series goes out ASAP, made by hand through the holidays. Tan leads. Chris gave consent on the call to use his voice and likeness ("I'm fine with you using my voice... dress me up in a Santa Claus costume"). Tan asked for 24 hours. Working session with Chris is tonight 7 to 8pm, with Fred if he can make it.
@@ -13,7 +13,7 @@ Find the video skills Tan already set up and list them in five lines: skill name
 - ~/.agents
 - ~/clauderemotion (Remotion)
 - ~/.hyperframes and ~/.heygen
-- C:\dev\tan-tests-everything
+- C:\dev\tan-tests-everything (clipping), the Tickets4Fans and GiftSolutions folders in C:\dev (both make videos)
 - connected MCP tools: Higgsfield, vidIQ, Canva
 
 Then copy or point the Stewardli work at the same setup. Make a working folder ~/stewardli-ai/field-notes-video, or ask Tan where it should live. Don't change his other projects.

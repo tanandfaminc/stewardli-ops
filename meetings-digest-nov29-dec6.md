@@ -10,6 +10,8 @@ Source: three meetings in the Claude project (Nov 29 checkpoint, Dec 3 social me
 - **Build vs buy is reopened.** The earlier rule was "don't build AI tooling in house." On Dec 6 the team leaned toward owning some of it. Decision is in January. Chris covers Claude costs in the meantime. For now Tan builds on his own setup and moves the skills over later.
 - **"100 pilot" offer stays.** It's underperforming because nobody has pitched it enough, not because of the concept.
 - **Commission-only phone caller:** Fred brings candidates to the Dec 13 meeting.
+- **Tan and Fred:** add stewardli.ai email to own LinkedIn (Chris already has).
+- **Dec 6 meeting notes sent by Tan (Dec 7)**, with his own notes on where they differ from the analysis.
 - **Next meeting:** Sun Dec 13, online, 5 to 7pm. Chris may be out of town.
 
 ## Done since Nov 29
@@ -40,7 +42,7 @@ Tan and Chris were in the same room. Tan was on his laptop, muted, so most of Ta
 
 These are Chris's: the Avalan prospecting story, 25 LinkedIn messages a day, 7 to 8pm weekday work block, "I'm fine with you using my voice... Santa Claus costume", outfit (Nike high tops, blazer or suit, Jays hat, watch, gold ring and bracelet), covering Claude costs until January, the commission caller idea.
 
-Unclear: the LinkedIn line "my own LinkedIn with my Tan and Fam Inc... linked to the nonprofit sector". It has Tan's company name but Chris's network. Confirm who is connecting what.
+LinkedIn (confirmed by Tan Dec 7): Tan and Fred each add their stewardli.ai email to their own LinkedIn as a work email, like Chris already has. That line was Chris telling them to.
 
 ## Dec 3 social media call
 Gemini captured 2 minutes and nothing usable. No record. Anything decided needs a recap from Tan.
