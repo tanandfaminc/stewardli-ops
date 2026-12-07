@@ -1,5 +1,7 @@
 # STATUS: read this first
 
+> **Dec 7 note:** for current state read meetings-digest-nov29-dec6.md first (agreement, Delaware campaign, animated Field Notes character). Today's build is prompts/S-field-notes-character.md. Aphasia live system notes below are from Nov 1 and the pilot has not run live calls.
+
 > **Nov 20 note:** the sections below were last fully updated Nov 1 and are stale on the Aphasia pilot. For Sunday Nov 22 work, read sunday-2026-11-22-prep.md and prompts M, N, O. Refresh this file before the next live-system change.
 
 Last updated: Sun Nov 1, 2026, 8:45pm (file clean). Previous: Thu Oct 29, 2026, 10:45am (Aphasia pipeline live for testing). Update this file at the end of every session that changes anything.
