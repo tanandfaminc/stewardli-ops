@@ -1,5 +1,7 @@
 # STATUS: read this first
 
+> **Dec 8 note (Field Notes, prompt S2):** work lives outside this repo in ~/stewardli-ai/field-notes-video on Tan's laptop (not committed: it holds Chris's likeness and, later, his voice). Done Dec 8: signature stills of the Version 2 avatar (signature/: email circles 400/200/120 px, slide 1920x1080), draft scripts for Ep 1 to 3 for Chris's sign-off (05-christmas-scripts.md), Ep 1 test render with a stock ElevenLabs placeholder voice, professional outfit, no lip sync (ep1-test/), and a cost per episode for each video generator (06-generator-quotes.md). Spent: 112 vidIQ credits on Dec 7 stills (56 left, refill Jan 1), about 400 ElevenLabs characters. Open: Chris's voice recording (not in yet), Christmas outfit still (28 vidIQ, needs Tan's yes), animation route (Tan's call), Chris signs off scripts.
+
 > **Dec 7 note:** for current state read meetings-digest-nov29-dec6.md first (agreement, Delaware campaign, animated Field Notes character). Today's build is prompts/S-field-notes-character.md. Aphasia live system notes below are from Nov 1 and the pilot has not run live calls.
 
 > **Nov 20 note:** the sections below were last fully updated Nov 1 and are stale on the Aphasia pilot. For Sunday Nov 22 work, read sunday-2026-11-22-prep.md and prompts M, N, O. Refresh this file before the next live-system change.
