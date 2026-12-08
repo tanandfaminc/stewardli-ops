@@ -51,3 +51,9 @@ Gemini captured 2 minutes and nothing usable. No record. Anything decided needs 
 - Fred drafts the agreement. Tan sends notes and reviews. Gemini had this backwards.
 - Vanaja (V-A-N-A-J-A) is Chris's wife and took the minutes.
 - Her minutes say Tan "initially proposed 15%... accepted Chris's counteroffer of 20%." The transcript reads as the group raising it to 20%. Tan decides whether to ask for a reword.
+
+## Added Dec 8: Dec 7 Tan and Chris call
+- Avatar Version 2 (big head) locked. Christmas run is 3 episodes: "The gifts are in", "The receipt is not a thank you", "The January silence". Concept 2 shelved because of the Humber risk. Full detail: prompts/S2-dec7-decisions.md.
+- Next campaign after Giving Tuesday is the tax receipt retention play. Keep it unspoken in public content.
+- Aphasia is back on. After meeting Chris, the funds development committee wants a broader group demo, and Peter wanted to start right away. Chris told them it's free and "piloting with partners".
+- Chris is holding his LinkedIn messages until his avatar signature is ready.
