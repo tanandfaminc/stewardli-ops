@@ -1,5 +1,7 @@
 # Prompt S: Field Notes animated character, day 1 (Mon Dec 7)
 
+**Update Dec 8: also read prompts/S2-dec7-decisions.md. It overrides this file where they differ.**
+
 Run this on Tan's laptop in Claude Code, started in C:\dev so it can see the video setups in tan-tests-everything, Tickets4Fans and GiftSolutions. If C:\dev\stewardli-ops is missing, clone github.com/tanandfaminc/stewardli-ops there. git pull, read STATUS.md, then meetings-digest-nov29-dec6.md, then this.
 
 ## Context
